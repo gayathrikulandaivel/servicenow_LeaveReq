@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f16b81b283ae8bd02997caffeeaad3d1" label="Leave request" max_length="40" name="x_2166830_leave_0_leave_request" type="collection">
+        <element label="Reason" max_length="40" name="reason" type="string"/>
+        <element choice="3" label="Leave Type" mandatory="true" max_length="40" name="leave_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Annual Leave" sequence="0" value="annual_leave"/>
+                <element inactive_on_update="false" label="Sick Leave" sequence="1" value="sick_leave"/>
+                <element inactive_on_update="false" label="Paternity Leave" sequence="3" value="paternity_leave"/>
+                <element inactive_on_update="false" label="Maternity Leave" sequence="2" value="maternity_leave"/>
+            </choice>
+        </element>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Start Date" mandatory="true" max_length="40" name="start_date" type="glide_date_time"/>
+        <element label="End Date" mandatory="true" max_length="40" name="end_date" type="glide_date_time"/>
+        <element choice="3" label="Status" max_length="255" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Requested" sequence="3" value="requested"/>
+                <element inactive_on_update="false" label="Approved" sequence="1" value="approved"/>
+                <element inactive_on_update="false" label="Waiting for approval" sequence="0" value="waiting_for_approval"/>
+                <element inactive_on_update="false" label="Rejected" sequence="2" value="rejected"/>
+            </choice>
+        </element>
+        <element default="javascript:incidentGetCaller();" dynamic_default_value="0d39d9105f220100a9ad2572f2b47796" label="Employee" max_length="32" name="employee" reference="sys_user" type="reference" use_dynamic_default="true"/>
+        <index name="index">
+            <element name="employee"/>
+        </index>
+        <index name="index2">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

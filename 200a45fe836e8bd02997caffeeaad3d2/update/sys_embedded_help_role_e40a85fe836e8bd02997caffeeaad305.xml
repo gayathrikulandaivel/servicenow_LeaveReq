@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_2166830_leave_0.user" name="x_2166830_leave_0.user">200a85fe836e8bd02997caffeeaad303</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 14:15:54</sys_created_on>
+        <sys_id>e40a85fe836e8bd02997caffeeaad305</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>200a85fe836e8bd02997caffeeaad303</sys_name>
+        <sys_package display_value="Leave Request Application" source="x_2166830_leave_0">200a45fe836e8bd02997caffeeaad3d2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Leave Request Application">200a45fe836e8bd02997caffeeaad3d2</sys_scope>
+        <sys_update_name>sys_embedded_help_role_e40a85fe836e8bd02997caffeeaad305</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 14:15:54</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_no_mtom">
+    <sc_cat_item_user_criteria_no_mtom action="DELETE">
+        <sc_cat_item display_value="Leave Request Management">4317a4cb832a0fd02997caffeeaad379</sc_cat_item>
+        <sys_class_name>sc_cat_item_user_criteria_no_mtom</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-11 06:48:54</sys_created_on>
+        <sys_id>6a4da40b836a0fd02997caffeeaad325</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Leave Request Management.Guest User</sys_name>
+        <sys_package display_value="Leave Request Application" source="x_2166830_leave_0">200a45fe836e8bd02997caffeeaad3d2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Leave Request Application">200a45fe836e8bd02997caffeeaad3d2</sys_scope>
+        <sys_update_name>sc_cat_item_user_criteria_no_mtom_6a4da40b836a0fd02997caffeeaad325</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-11 06:48:54</sys_updated_on>
+        <user_criteria display_value="Guest User">76f09af6cb1200108ad442fcf7076dbf</user_criteria>
+    </sc_cat_item_user_criteria_no_mtom>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Leave Request Application">200a45fe836e8bd02997caffeeaad3d2</application>
+        <file_path/>
+        <instance_id>764c2012eb4e8fdc3a48f459bad0cda0</instance_id>
+        <instance_name>dev437080</instance_name>
+        <name>sc_cat_item_user_criteria_no_mtom_6a4da40b836a0fd02997caffeeaad325</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_no_mtom"><sc_cat_item_user_criteria_no_mtom action="INSERT_OR_UPDATE"><sc_cat_item display_value="Leave Request Management">4317a4cb832a0fd02997caffeeaad379</sc_cat_item><sys_class_name>sc_cat_item_user_criteria_no_mtom</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-11 06:48:54</sys_created_on><sys_id>6a4da40b836a0fd02997caffeeaad325</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Leave Request Management.Guest User</sys_name><sys_package display_value="Leave Request Application" source="x_2166830_leave_0">200a45fe836e8bd02997caffeeaad3d2</sys_package><sys_policy/><sys_scope display_value="Leave Request Application">200a45fe836e8bd02997caffeeaad3d2</sys_scope><sys_update_name>sc_cat_item_user_criteria_no_mtom_6a4da40b836a0fd02997caffeeaad325</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-11 06:48:54</sys_updated_on><user_criteria display_value="Guest User">76f09af6cb1200108ad442fcf7076dbf</user_criteria></sc_cat_item_user_criteria_no_mtom></record_update>]]></payload>
+        <payload_hash>-1958470471</payload_hash>
+        <record_name>Leave Request Management.Guest User</record_name>
+        <reverted_from/>
+        <source>240a45fe836e8bd02997caffeeaad3d6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-11 06:48:54</sys_created_on>
+        <sys_id>6a4da40b836a0fd02997caffeeaad32b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fef94ce4e0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-11 06:48:54</sys_updated_on>
+        <type>Catalog Item Not Available for</type>
+        <update_guid>e24da40b5f6a0fd05b75e622c2a2722a</update_guid>
+        <update_guid_history>e24da40b5f6a0fd05b75e622c2a2722a:-1958470471</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Leave Request Management.Guest User">f020f08f836a0fd02997caffeeaad3a9</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-11 07:01:21</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_user_criteria_no_mtom">sc_cat_item_user_criteria_no_mtom</sys_db_object>
+        <sys_id>0982102c2a4e4a118394436c25264171</sys_id>
+        <sys_metadata>6a4da40b836a0fd02997caffeeaad325</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Leave Request Management.Guest User</sys_name>
+        <sys_package display_value="Leave Request Application" source="x_2166830_leave_0">200a45fe836e8bd02997caffeeaad3d2</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Leave Request Application">200a45fe836e8bd02997caffeeaad3d2</sys_scope>
+        <sys_scope_delete display_value="">3f1fc66f29a4451ea810cd8481609324</sys_scope_delete>
+        <sys_update_name>sc_cat_item_user_criteria_no_mtom_6a4da40b836a0fd02997caffeeaad325</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_user_criteria_no_mtom_6a4da40b836a0fd02997caffeeaad325">6a4da40b836a0fd02997caffeeaad32b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-11 07:01:21</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
