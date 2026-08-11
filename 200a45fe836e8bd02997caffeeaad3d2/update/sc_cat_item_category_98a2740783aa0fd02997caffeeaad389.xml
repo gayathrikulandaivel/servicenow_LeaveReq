@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Leave Request Management">4317a4cb832a0fd02997caffeeaad379</sc_cat_item>
+        <sc_category display_value="Services">109f0438c6112276003ae8ac13e7009d</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-11 07:12:14</sys_created_on>
+        <sys_id>98a2740783aa0fd02997caffeeaad389</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Services.Leave Request Management</sys_name>
+        <sys_package display_value="Leave Request Application" source="x_2166830_leave_0">200a45fe836e8bd02997caffeeaad3d2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Leave Request Application">200a45fe836e8bd02997caffeeaad3d2</sys_scope>
+        <sys_update_name>sc_cat_item_category_98a2740783aa0fd02997caffeeaad389</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-11 07:12:14</sys_updated_on>
+    </sc_cat_item_category>
+</record_update>
